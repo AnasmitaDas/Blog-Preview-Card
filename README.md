@@ -22,8 +22,7 @@ The challenge is simple.We have to just design a card showing of blog signifying
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: [Add live site URL here](https://anasmitadas.github.io/Blog-Preview-Card/)
 
 ## My process
 
