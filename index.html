@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <!-- <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style> -->
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    :root{
+        --Yellow: hsl(47, 88%, 63%);
+
+        --White: hsl(0, 0%, 100%);
+
+        --Gray-500: hsl(0, 0%, 42%);
+        --Gray-950: hsl(0, 0%, 7%);
+    }
+  </style>
+</head>
+<body class="flex justify-center items-center min-h-screen bg-(--Yellow) ">
+    <main class="card border w-full max-w-[300px] p-[20px] rounded-lg bg-(--White) shadow-[7px_7px_0_0]">
+        <figure>
+            <img src="./illustration-article.svg" alt="illustrative-article" class="rounded-lg mb-[20px] ">
+            <figcaption class="border inline px-[5px] py-[2px] mt-[25px] mb-[10px] rounded-sm bg-(--Yellow) font-[700] ">Learning</figcaption>
+        </figure>
+        <p class="eyebrow mt-[10px] font-[500] text-[13px] ">Published <time datetime="2026-12-25">21 Dec 2023</time></p>
+        <h1 class="my-[10px] text-[20px] font-[800] ">HTML & CSS foundations
+        </h1>
+        <p class="content mb-[20px] opacity-50 font-[400] ">These languages are the backbone of every website, defining structure, content, and presentation.</p>
+        <footer class="flex">
+            <figure><img src="./image-avatar.webp" alt="avatar" class="w-[30px] mr-[15px] "></figure>
+            <p class="font-[700] ">Greg Hooper</p>
+        </footer>
+    </main>
+</body>
+</html>
